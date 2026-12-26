@@ -2,8 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/2c8aa97c-d46b-4e87-bbb6-252aa36f780e
-
+**URL**: https://smartagriculture2.netlify.app/
 ## How can I edit this code?
 
 There are several ways of editing your application.
